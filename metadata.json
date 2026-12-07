@@ -1,0 +1,6 @@
+{
+  "name": "MyGuruCemerlang",
+  "description": "Aplikasi dokumentasi dan penyusunan bukti permohonan Guru Cemerlang secara luar talian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
